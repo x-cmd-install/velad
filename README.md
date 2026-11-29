@@ -14,11 +14,11 @@ x install velad
 
 ## Code insight
 
-Total: **3,281** lines of code across **40** files in the top 5 languages.
+Total: **3,330** lines of code across **42** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 2,720 | 234 | 336 | 28 |
+| Go | 2,769 | 235 | 346 | 30 |
 | Sh | 357 | 33 | 94 | 8 |
 | Makefile | 123 | 1 | 27 | 2 |
 | PowerShell | 80 | 7 | 11 | 1 |
@@ -32,27 +32,27 @@ Total: **3,281** lines of code across **40** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.9.5` (2023-08-02)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-28
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 74 · **Forks**: 19 · **Open issues**: 46 · **Contributors**: 40
+- **Stars**: 74 · **Forks**: 19 · **Open issues**: 46 · **Contributors**: 41
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 108 · **Open PRs**: 1 · **Closed issues**: 20 · **Open issues**: 26 · **Commits**: 234
+- **Releases**: 54 · **Merged PRs**: 109 · **Open PRs**: 0 · **Closed issues**: 21 · **Open issues**: 25 · **Commits**: 235
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 1 | 0 | 3 | 1 |
-| last60d | 2026-09-29 | 0 | 4 | 1 | 0 | 3 | 2 |
-| 90d | 2026-08-30 | 0 | 4 | 1 | 0 | 3 | 2 |
-| last180d | 2026-06-01 | 0 | 7 | 1 | 0 | 3 | 5 |
-| 360d | 2025-12-03 | 0 | 7 | 1 | 0 | 3 | 5 |
-| last720d | 2024-12-08 | 0 | 8 | 1 | 1 | 4 | 6 |
+| 30d | 2026-10-30 | 0 | 1 | 0 | 1 | 2 | 0 |
+| last60d | 2026-09-30 | 0 | 5 | 0 | 1 | 2 | 0 |
+| 90d | 2026-08-31 | 0 | 5 | 0 | 1 | 2 | 0 |
+| last180d | 2026-06-02 | 0 | 8 | 0 | 1 | 2 | 0 |
+| 360d | 2025-12-04 | 0 | 8 | 0 | 1 | 2 | 0 |
+| last720d | 2024-12-09 | 0 | 9 | 0 | 2 | 3 | 7 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for velad lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:41:14Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:32:14Z._
