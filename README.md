@@ -47,12 +47,12 @@ Total: **3,330** lines of code across **42** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 2 | 2 |
-| last60d | 2026-10-09 | 0 | 1 | 0 | 1 | 2 | 2 |
-| 90d | 2026-09-09 | 0 | 5 | 0 | 1 | 2 | 3 |
-| last180d | 2026-06-11 | 0 | 8 | 0 | 1 | 2 | 6 |
-| 360d | 2025-12-13 | 0 | 8 | 0 | 1 | 2 | 6 |
-| last720d | 2024-12-18 | 0 | 9 | 0 | 2 | 3 | 7 |
+| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 2 | 2 |
+| last60d | 2026-10-10 | 0 | 1 | 0 | 1 | 2 | 2 |
+| 90d | 2026-09-10 | 0 | 5 | 0 | 1 | 2 | 3 |
+| last180d | 2026-06-12 | 0 | 8 | 0 | 1 | 2 | 6 |
+| 360d | 2025-12-14 | 0 | 8 | 0 | 1 | 2 | 6 |
+| last720d | 2024-12-19 | 0 | 9 | 0 | 2 | 3 | 7 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for velad lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:00:19Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:33:37Z._
